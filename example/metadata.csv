@@ -1,0 +1,32 @@
+sample_id,Isolation_Source,Host,cluster
+DEMO_01,soil,,C1
+DEMO_02,river water,,C1
+DEMO_03,marine sediment,,
+DEMO_04,compost,,
+DEMO_05,seawater,,
+DEMO_06,rhizosphere soil,,
+DEMO_07,agricultural soil,,
+DEMO_08,leaf,,
+DEMO_09,activated sludge,,
+DEMO_10,wastewater,,
+DEMO_11,forest soil,,
+DEMO_12,plant root,,
+DEMO_13,kimchi,,C2
+DEMO_14,cheese,,C2
+DEMO_15,human feces,,C2
+DEMO_16,milk,,
+DEMO_17,natto,,
+DEMO_18,yogurt,,
+DEMO_19,meat,,
+DEMO_20,blood,,
+DEMO_21,fermented soybean paste,,
+DEMO_22,chicken,,
+DEMO_23,cattle,,
+DEMO_24,saliva,,
+DEMO_25,mosquito,,
+DEMO_26,larval habitat water,Anopheles gambiae,
+DEMO_27,gut,Aedes aegypti,
+DEMO_28,,soil,
+DEMO_29,laboratory strain,,
+DEMO_30,,,
+DEMO_31,soil,,

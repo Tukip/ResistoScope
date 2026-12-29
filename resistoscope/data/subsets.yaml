@@ -1,0 +1,7 @@
+# Subset reports: samples whose text matches any keyword (whole words, any case).
+# columns (optional) lists the columns of tables/samples.csv to search.
+# Default: source_text and host_text. Add your own subsets below.
+
+mosquito:
+  description: Samples whose isolation source or host mentions a mosquito
+  keywords: ["mosquito", "mosquitoes", "mosquitos", "aedes", "anopheles", "culex", "culicidae"]

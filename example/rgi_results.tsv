@@ -1,0 +1,73 @@
+Sample	ORF_ID	Cut_Off	Best_Hit_ARO	Best_Identities	Percentage Length of Reference Sequence	Drug Class	Resistance Mechanism	AMR Gene Family
+DEMO_01	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_01	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_01	orf_3	Strict	demo_bla	99.5	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_02	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_02	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_02	orf_3	Perfect	demo_mph	99.5	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_03	orf_1	Strict	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_03	orf_2	Perfect	demo_tet	92.0	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_04	orf_1	Perfect	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_04	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_04	orf_3	Strict	demo_mph	99.5	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_05	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_05	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_05	orf_3	Strict	demo_rare	35.0	60.0	demo class C	antibiotic target alteration	demo rare family
+DEMO_06	orf_1	Strict	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_06	orf_2	Strict	demo_tet	92.0	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_06	orf_3	Strict	demo_mph	92.0	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_07	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_07	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_08	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_08	orf_2	Perfect	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_08	orf_3	Strict	demo_mph	99.5	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_09	orf_1	Perfect	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_09	orf_2	Strict	demo_tet	92.0	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_10	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_10	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_10	orf_3	Strict	demo_mph	99.5	60.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_11	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_12	orf_1	Strict	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_12	orf_2	Strict	demo_mph	92.0	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_13	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_13	orf_2	Perfect	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_13	orf_3	Strict	demo_bla	99.5	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_14	orf_1	Perfect	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_14	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_14	orf_3	Strict	demo_mph	99.5	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_14	orf_4	Strict	demo_bla	99.5	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_15	orf_1	Strict	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_15	orf_2	Strict	demo_bla	92.0	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_16	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_16	orf_2	Strict	demo_mph	99.5	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_16	orf_3	Strict	demo_bla	99.5	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_17	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_17	orf_2	Strict	demo_bla	99.5	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_17	orf_3	Perfect	demo_rare	35.0	60.0	demo class C	antibiotic target alteration	demo rare family
+DEMO_18	orf_1	Strict	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_18	orf_2	Perfect	demo_mph	92.0	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_18	orf_3	Strict	demo_bla	92.0	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_19	orf_1	Perfect	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_19	orf_2	Strict	demo_bla	99.5	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_20	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_20	orf_2	Strict	demo_mph	99.5	60.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_20	orf_3	Strict	demo_bla	99.5	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_21	orf_1	Strict	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_21	orf_2	Strict	demo_bla	92.0	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_22	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_22	orf_2	Strict	demo_mph	99.5	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_23	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_24	orf_1	Perfect	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_24	orf_2	Strict	demo_mph	92.0	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_25	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_25	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_26	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_26	orf_2	Strict	demo_tet	99.5	100.0	tetracycline antibiotic	antibiotic efflux	demo tet family
+DEMO_26	orf_3	Strict	demo_mph	99.5	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_27	orf_1	Strict	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_27	orf_2	Strict	demo_bla	92.0	100.0	cephalosporin	antibiotic inactivation	demo bla family
+DEMO_28	orf_1	Strict	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_28	orf_2	Perfect	demo_mph	99.5	100.0	macrolide antibiotic	antibiotic inactivation	demo mph family
+DEMO_29	orf_1	Perfect	demo_efflux	99.5	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_30	orf_1	Strict	demo_efflux	92.0	100.0	demo class A; demo class B	antibiotic efflux	demo efflux family
+DEMO_30	orf_2	Strict	demo_mph	92.0	60.0	macrolide antibiotic	antibiotic inactivation	demo mph family
